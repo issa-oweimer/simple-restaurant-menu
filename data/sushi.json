@@ -1,0 +1,18 @@
+[
+    {
+        "name": "California Roll",
+        "description": "A popular sushi roll prepared with rice and fresh ingredients."
+    },
+    {
+        "name": "Salmon Sushi",
+        "description": "Fresh salmon served with Japanese sushi rice."
+    },
+    {
+        "name": "Tuna Roll",
+        "description": "A sushi roll containing fresh tuna and rice."
+    },
+    {
+        "name": "Tempura Roll",
+        "description": "A crispy sushi roll inspired by Japanese tempura."
+    }
+]

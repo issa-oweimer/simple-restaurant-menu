@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Fried",
+        "description": "Fried chiken is very deleciuos and very light on stomac"
+    },
+    {
+        "name": "Boiled",
+        "description": "Boiled chiken is very healthy however it is not that tatsty."
+    },
+    {
+        "name": "Grilled",
+        "description": "On top of a coal fire that is very hot this kind is cooked and added to it a hot spices"
+    },
+    {
+        "name": "Alfredo",
+        "description": "This is the easiest, creamiest chicken alfredo you will ever make."
+    },
+    {
+        "name": "Lemon Pepper Chicken",
+        "description": "This lemon pepper chicken makes chicken exciting again."
+    },
+    {
+        "name": "Roast",
+        "description": "You need this classic recipe in your arsenal."
+    },
+    {
+        "name": "Biryani",
+        "description": "Chicken biryani is such an easy and delicious dinner. Served over fluffy white rice, it’s hard to resist."
+    },
+    {
+        "name": "Tamale Pie",
+        "description": "A layer of cornbread topped with cheesy shredded chicken."
+    }
+]

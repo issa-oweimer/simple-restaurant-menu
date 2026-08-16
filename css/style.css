@@ -1,0 +1,227 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+
+    padding: 20px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: white;
+}
+
+
+/* Main Heading */
+
+h1 {
+    text-align: center;
+
+    font-size: 175%;
+
+    margin-bottom: 30px;
+}
+
+
+/* Main Menu */
+
+.menu {
+    display: flex;
+
+    gap: 20px;
+}
+
+
+/* Restaurant Sections */
+
+.section {
+    position: relative;
+
+    width: 33.33%;
+
+    min-height: 180px;
+
+    padding: 55px 15px 15px 15px;
+
+    border: 1px solid black;
+
+    cursor: pointer;
+
+    transition: transform 0.2s ease;
+}
+
+
+/* Mouse Hover */
+
+.section:hover {
+    cursor: pointer;
+
+    transform: scale(1.02);
+}
+
+
+/* Section Titles */
+
+.section-title {
+    position: absolute;
+
+    top: 0;
+
+    right: 0;
+
+    padding: 8px 25px;
+
+    border-left: 1px solid black;
+
+    border-bottom: 1px solid black;
+
+    font-size: 125%;
+
+    font-weight: bold;
+}
+
+
+/* Chicken */
+
+.chicken {
+    background-color: #f4cccc;
+}
+
+
+.chicken .section-title {
+    background-color: #e06666;
+}
+
+
+/* Beef */
+
+.beef {
+    background-color: #d9ead3;
+}
+
+
+.beef .section-title {
+    background-color: #93c47d;
+}
+
+
+/* Sushi */
+
+.sushi {
+    background-color: #cfe2f3;
+}
+
+
+.sushi .section-title {
+    background-color: #6fa8dc;
+}
+
+
+/* Menu Items */
+
+.items {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+/* Individual Item */
+
+.item {
+    padding: 10px;
+
+    border: 1px solid black;
+
+    background-color: rgba(255, 255, 255, 0.5);
+
+    cursor: pointer;
+}
+
+
+.item:hover {
+    cursor: pointer;
+}
+
+
+/* Item Name */
+
+.item-name {
+    margin-top: 0;
+
+    font-size: 120%;
+}
+
+
+/* Item Description */
+
+.item-description {
+    margin-bottom: 0;
+
+    line-height: 1.5;
+}
+
+
+/* Selected Section */
+
+.section.selected {
+    width: 100%;
+}
+
+
+/* Hidden Sections */
+
+.section.hidden {
+    display: none;
+}
+
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+    .menu {
+        flex-wrap: wrap;
+    }
+
+
+    .section {
+        width: calc(50% - 10px);
+    }
+
+
+    .section:last-child {
+        width: 100%;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    body {
+        padding: 10px;
+    }
+
+
+    .menu {
+        display: block;
+    }
+
+
+    .section,
+    .section:last-child {
+
+        width: 100%;
+
+        margin-bottom: 20px;
+
+    }
+
+}

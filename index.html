@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simple Restaurant Menu</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Simple Restaurant Menu</h1>
+    </header>
+
+
+    <main id="menu" class="menu">
+
+        <!-- Chicken Section -->
+        <section
+            class="section chicken"
+            data-json="data/chicken.json"
+            data-title="Chicken">
+
+            <div class="section-title">
+                Chicken
+            </div>
+
+            <div class="items"></div>
+
+        </section>
+
+
+        <!-- Beef Section -->
+        <section
+            class="section beef"
+            data-json="data/beef.json"
+            data-title="Beef">
+
+            <div class="section-title">
+                Beef
+            </div>
+
+            <div class="items"></div>
+
+        </section>
+
+
+        <!-- Sushi Section -->
+        <section
+            class="section sushi"
+            data-json="data/sushi.json"
+            data-title="Sushi">
+
+            <div class="section-title">
+                Sushi
+            </div>
+
+            <div class="items"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Template used to display menu items -->
+    <template id="item-template">
+
+        <div class="item">
+
+            <h2 class="item-name"></h2>
+
+            <p class="item-description"></p>
+
+        </div>
+
+    </template>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
